@@ -1,0 +1,52 @@
+{
+  "version": "2.0.0",
+  "providers": {
+    "openrouter": {
+      "enabled": true,
+      "priority": 1,
+      "rate_limit": 60,
+      "models": {
+        "architect": "deepseek/deepseek-r1:free",
+        "coder": "google/gemma-2-27b-it:free",
+        "reviewer": "anthropic/claude-3-haiku:beta"
+      }
+    },
+    "ollama": {
+      "enabled": true,
+      "priority": 2,
+      "models": {
+        "architect": "deepseek-r1:8b",
+        "coder": "deepseek-coder:1.3b",
+        "reviewer": "mistral:latest"
+      }
+    }
+  },
+  "analysis": {
+    "batch_size": 5,
+    "max_file_size_mb": 1,
+    "timeout_seconds": 60,
+    "excluded_patterns": [
+      "node_modules",
+      ".git",
+      "dist",
+      "build"
+    ]
+  },
+  "caching": {
+    "enabled": true,
+    "ttl_hours": 24,
+    "max_size_mb": 100
+  },
+  "monitoring": {
+    "enabled": true,
+    "interval_seconds": 300,
+    "watch_patterns": [
+      "src/**/*",
+      "public/**/*",
+      "*.js",
+      "*.ts",
+      "*.jsx",
+      "*.tsx"
+    ]
+  }
+}

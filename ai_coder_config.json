@@ -1,0 +1,50 @@
+{
+  "models": {
+    "architect": {
+      "name": "deepseek-r1:8b",
+      "temperature": 0.7,
+      "description": "For high-level architectural analysis"
+    },
+    "coder": {
+      "name": "deepseek-coder:1.3b", 
+      "temperature": 0.3,
+      "description": "For code-specific tasks and reviews"
+    },
+    "reviewer": {
+      "name": "deepseek-r1:8b",
+      "temperature": 0.5,
+      "description": "For code quality and security reviews"
+    },
+    "tester": {
+      "name": "deepseek-coder:1.3b",
+      "temperature": 0.4,
+      "description": "For testing strategy generation"
+    },
+    "optimizer": {
+      "name": "deepseek-coder:1.3b",
+      "temperature": 0.3,
+      "description": "For performance optimization analysis"
+    }
+  },
+  "analysis": {
+    "max_files_per_analysis": 5,
+    "max_file_size_kb": 50,
+    "max_total_chars": 8000,
+    "excluded_directories": [".git", "__pycache__", "node_modules", ".vscode", ".idea"],
+    "code_extensions": [".py", ".js", ".ts", ".jsx", ".tsx", ".cs", ".java", ".cpp", ".c", ".h", ".php", ".rb", ".go", ".rs"],
+    "config_extensions": [".json", ".yml", ".yaml", ".toml", ".ini", ".cfg", ".env"],
+    "doc_extensions": [".md", ".txt", ".rst", ".adoc"]
+  },
+  "output": {
+    "save_json": true,
+    "save_summary": true,
+    "show_thinking": true,
+    "color_output": true,
+    "timestamp_format": "%Y-%m-%d %H:%M:%S"
+  },
+  "monitoring": {
+    "default_interval_minutes": 5,
+    "max_files_to_track": 100,
+    "size_change_threshold_mb": 0.1
+  }
+}

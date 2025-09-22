@@ -1,0 +1,45 @@
+# Requirements for Autonomous AI Coding Agent System
+
+# Core CrewAI framework (standalone, no LangChain dependency)
+crewai>=0.80.0
+crewai-tools>=0.15.0
+
+# File system monitoring
+watchdog>=4.0.0
+
+# Core requirements
+requests>=2.31.0
+aiohttp>=3.8.0
+python-dotenv>=1.0.0
+
+# Async support
+asyncio>=3.4.3
+aiofiles>=23.1.0
+
+# Additional tools
+pydantic>=2.0.0
+
+# Optional but recommended for better functionality
+psutil>=5.9.0          # System monitoring
+GitPython>=3.1.0       # Git integration
+python-magic>=0.4.0    # File type detection
+
+# Development and testing tools (optional)
+pytest>=7.0.0
+pylint>=2.17.0
+black>=23.7.0          # Code formatting
+flake8>=6.0.0          # Linting
+mypy>=1.0.0           # Type checking
+
+# Web framework support (if working with web projects)
+flask>=3.0.0
+fastapi>=0.100.0
+
+# Database support (if working with data projects)
+sqlalchemy>=2.0.0
+
+# Additional useful packages
+rich>=13.0.0          # Better console output
+click>=8.0.0          # Command line interface
+tqdm>=4.65.0          # Progress bars
+colorama>=0.4.6
